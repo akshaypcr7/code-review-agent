@@ -163,7 +163,7 @@ TOOLS = [
 ]
 
 
-# ── Tool dispatcher ───────────────────────────────────────────────────────────
+# Tool dispatcher
 
 def dispatch_tool(name: str, inputs: dict) -> tuple[dict, bool]:
     """
@@ -206,7 +206,7 @@ def dispatch_tool(name: str, inputs: dict) -> tuple[dict, bool]:
         }, True
 
 
-# ── Agent ─────────────────────────────────────────────────────────────────────
+# Agent
 
 MAX_TURNS = 10
 
@@ -234,7 +234,7 @@ class CodeReviewAgent:
             turns += 1
             response = client.messages.create(
                 model=MODEL,
-                max_tokens=1024,
+                max_tokens=8096,
                 system=self.system_prompt,
                 tools=TOOLS,
                 messages=self.conversation,
@@ -283,8 +283,11 @@ class CodeReviewAgent:
                 self.conversation.append({"role": "user", "content": tool_results})
                 continue
 
-            # Unexpected stop reason (e.g. "max_tokens") — log and exit loop
+            # Unexpected stop reason (e.g. "max_tokens") — salvage whatever text came back
             logging.warning("Unexpected stop_reason=%r after %d turn(s)", response.stop_reason, turns)
+            for block in response.content:
+                if hasattr(block, "text"):
+                    final_text += block.text
             break
 
         else:
@@ -305,7 +308,7 @@ class CodeReviewAgent:
         self.tool_calls_log = []
 
 
-# ── System prompts (two variants for eval comparison) ─────────────────────────
+# System prompts (two variants for eval comparison)
 
 SYSTEM_PROMPT_A = """You are a code review assistant with six tools:
 
