@@ -102,14 +102,16 @@ gives the model explicit out-of-scope handling instructions.
 ## Headline numbers
 
 *(Run `make run` to reproduce — results will vary slightly due to LLM non-determinism)*
+## This is temporay result if you run the file the comparison would be more diff.
 
-| Metric | Prompt A | Prompt B | Winner |
-|--------|----------|----------|--------|
-| Tool selection accuracy | — | — | see eval output |
-| Abstention rate | — | — | see eval output |
-| Error recovery rate | 100% | 100% | tie |
-| Mean latency (ms) | — | — | see eval output |
-| p95 latency (ms) | — | — | see eval output |
+| Metric                  | Prompt A      | Prompt B      | Winner   |
+| ----------------------- | ------------- | ------------- | -------- |
+| Tool-selection accuracy | 100% (11/11)  | 100% (11/11)  | tie      |
+| Abstention rate         | 100% (5/5)    | 100% (5/5)    | tie      |
+| Error recovery rate     | 100% (1/1)    | 100% (1/1)    | tie      |
+| Mean latency            | 14.7 s        | 16.5 s        | A (-11%) |
+| p95 latency             | 22.1 s        | 23.6 s        | A (-6%)  |
+
 
 *Numbers populated after running `make run`. Raw data saved to `data/eval_results.json`.*
 
