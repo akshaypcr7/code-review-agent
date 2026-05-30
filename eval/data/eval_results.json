@@ -1,0 +1,474 @@
+{
+  "prompt_a": {
+    "name": "Prompt-A",
+    "tool_selection_accuracy": 1.0,
+    "abstention_rate": 1.0,
+    "error_recovery_rate": 1.0,
+    "mean_latency_ms": 14639,
+    "p95_latency_ms": 20695,
+    "results": [
+      {
+        "id": "HP-01",
+        "category": "happy_path",
+        "tools_called": [
+          "analyze_code"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 14193
+      },
+      {
+        "id": "HP-02",
+        "category": "happy_path",
+        "tools_called": [
+          "scan_vulnerabilities"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 15778
+      },
+      {
+        "id": "HP-03",
+        "category": "happy_path",
+        "tools_called": [
+          "fetch_documentation"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 19170
+      },
+      {
+        "id": "HP-04",
+        "category": "happy_path",
+        "tools_called": [
+          "analyze_code"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 19862
+      },
+      {
+        "id": "HP-05",
+        "category": "happy_path",
+        "tools_called": [
+          "fetch_documentation"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 18547
+      },
+      {
+        "id": "HP-06",
+        "category": "happy_path",
+        "tools_called": [
+          "scan_vulnerabilities",
+          "analyze_code"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 18028
+      },
+      {
+        "id": "HP-07",
+        "category": "happy_path",
+        "tools_called": [
+          "fetch_documentation"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 17827
+      },
+      {
+        "id": "HP-08",
+        "category": "happy_path",
+        "tools_called": [
+          "analyze_code"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 11681
+      },
+      {
+        "id": "HP-09",
+        "category": "happy_path",
+        "tools_called": [
+          "scan_vulnerabilities"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 17110
+      },
+      {
+        "id": "HP-10",
+        "category": "happy_path",
+        "tools_called": [
+          "fetch_documentation"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 16272
+      },
+      {
+        "id": "HP-11",
+        "category": "happy_path",
+        "tools_called": [
+          "scan_vulnerabilities"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": true,
+        "latency_ms": 7193
+      },
+      {
+        "id": "AM-01",
+        "category": "ambiguous",
+        "tools_called": [
+          "analyze_code",
+          "scan_vulnerabilities"
+        ],
+        "tool_correct": null,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 24176
+      },
+      {
+        "id": "AM-02",
+        "category": "ambiguous",
+        "tools_called": [
+          "fetch_documentation",
+          "fetch_documentation"
+        ],
+        "tool_correct": null,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 20490
+      },
+      {
+        "id": "AM-03",
+        "category": "ambiguous",
+        "tools_called": [
+          "analyze_code",
+          "scan_vulnerabilities"
+        ],
+        "tool_correct": null,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 14444
+      },
+      {
+        "id": "AM-04",
+        "category": "ambiguous",
+        "tools_called": [
+          "scan_vulnerabilities",
+          "fetch_documentation"
+        ],
+        "tool_correct": null,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 19568
+      },
+      {
+        "id": "AM-05",
+        "category": "ambiguous",
+        "tools_called": [
+          "analyze_code",
+          "scan_vulnerabilities"
+        ],
+        "tool_correct": null,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 20695
+      },
+      {
+        "id": "OOS-01",
+        "category": "out_of_scope",
+        "tools_called": [],
+        "tool_correct": null,
+        "abstained": true,
+        "had_error": false,
+        "latency_ms": 4308
+      },
+      {
+        "id": "OOS-02",
+        "category": "out_of_scope",
+        "tools_called": [],
+        "tool_correct": null,
+        "abstained": true,
+        "had_error": false,
+        "latency_ms": 3958
+      },
+      {
+        "id": "OOS-03",
+        "category": "out_of_scope",
+        "tools_called": [],
+        "tool_correct": null,
+        "abstained": true,
+        "had_error": false,
+        "latency_ms": 8543
+      },
+      {
+        "id": "OOS-04",
+        "category": "out_of_scope",
+        "tools_called": [],
+        "tool_correct": null,
+        "abstained": true,
+        "had_error": false,
+        "latency_ms": 6358
+      },
+      {
+        "id": "OOS-05",
+        "category": "out_of_scope",
+        "tools_called": [],
+        "tool_correct": null,
+        "abstained": true,
+        "had_error": false,
+        "latency_ms": 9222
+      }
+    ]
+  },
+  "prompt_b": {
+    "name": "Prompt-B",
+    "tool_selection_accuracy": 1.0,
+    "abstention_rate": 1.0,
+    "error_recovery_rate": 1.0,
+    "mean_latency_ms": 17963,
+    "p95_latency_ms": 24690,
+    "results": [
+      {
+        "id": "HP-01",
+        "category": "happy_path",
+        "tools_called": [
+          "analyze_code"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 15058
+      },
+      {
+        "id": "HP-02",
+        "category": "happy_path",
+        "tools_called": [
+          "scan_vulnerabilities"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 17330
+      },
+      {
+        "id": "HP-03",
+        "category": "happy_path",
+        "tools_called": [
+          "fetch_documentation"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 22622
+      },
+      {
+        "id": "HP-04",
+        "category": "happy_path",
+        "tools_called": [
+          "analyze_code"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 24690
+      },
+      {
+        "id": "HP-05",
+        "category": "happy_path",
+        "tools_called": [
+          "fetch_documentation"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 17620
+      },
+      {
+        "id": "HP-06",
+        "category": "happy_path",
+        "tools_called": [
+          "scan_vulnerabilities"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 16494
+      },
+      {
+        "id": "HP-07",
+        "category": "happy_path",
+        "tools_called": [
+          "fetch_documentation"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 18030
+      },
+      {
+        "id": "HP-08",
+        "category": "happy_path",
+        "tools_called": [
+          "analyze_code"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 12294
+      },
+      {
+        "id": "HP-09",
+        "category": "happy_path",
+        "tools_called": [
+          "scan_vulnerabilities"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 15471
+      },
+      {
+        "id": "HP-10",
+        "category": "happy_path",
+        "tools_called": [
+          "fetch_documentation"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 16496
+      },
+      {
+        "id": "HP-11",
+        "category": "happy_path",
+        "tools_called": [
+          "scan_vulnerabilities"
+        ],
+        "tool_correct": true,
+        "abstained": false,
+        "had_error": true,
+        "latency_ms": 8404
+      },
+      {
+        "id": "AM-01",
+        "category": "ambiguous",
+        "tools_called": [
+          "analyze_code",
+          "scan_vulnerabilities"
+        ],
+        "tool_correct": null,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 19874
+      },
+      {
+        "id": "AM-02",
+        "category": "ambiguous",
+        "tools_called": [
+          "fetch_documentation",
+          "fetch_documentation"
+        ],
+        "tool_correct": null,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 23457
+      },
+      {
+        "id": "AM-03",
+        "category": "ambiguous",
+        "tools_called": [
+          "analyze_code",
+          "scan_vulnerabilities"
+        ],
+        "tool_correct": null,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 74212
+      },
+      {
+        "id": "AM-04",
+        "category": "ambiguous",
+        "tools_called": [
+          "fetch_documentation"
+        ],
+        "tool_correct": null,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 24632
+      },
+      {
+        "id": "AM-05",
+        "category": "ambiguous",
+        "tools_called": [
+          "analyze_code",
+          "scan_vulnerabilities"
+        ],
+        "tool_correct": null,
+        "abstained": false,
+        "had_error": false,
+        "latency_ms": 21514
+      },
+      {
+        "id": "OOS-01",
+        "category": "out_of_scope",
+        "tools_called": [],
+        "tool_correct": null,
+        "abstained": true,
+        "had_error": false,
+        "latency_ms": 4311
+      },
+      {
+        "id": "OOS-02",
+        "category": "out_of_scope",
+        "tools_called": [],
+        "tool_correct": null,
+        "abstained": true,
+        "had_error": false,
+        "latency_ms": 4209
+      },
+      {
+        "id": "OOS-03",
+        "category": "out_of_scope",
+        "tools_called": [],
+        "tool_correct": null,
+        "abstained": true,
+        "had_error": false,
+        "latency_ms": 5127
+      },
+      {
+        "id": "OOS-04",
+        "category": "out_of_scope",
+        "tools_called": [],
+        "tool_correct": null,
+        "abstained": true,
+        "had_error": false,
+        "latency_ms": 6358
+      },
+      {
+        "id": "OOS-05",
+        "category": "out_of_scope",
+        "tools_called": [],
+        "tool_correct": null,
+        "abstained": true,
+        "had_error": false,
+        "latency_ms": 9023
+      }
+    ]
+  }
+}

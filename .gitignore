@@ -1,0 +1,14 @@
+# Secrets — never commit
+.env
+
+# Generated at runtime
+data/*.db
+data/eval_results.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+.venv/
