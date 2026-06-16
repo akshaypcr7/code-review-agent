@@ -1,4 +1,4 @@
-# Code Review Agent — LEC AI Internship Submission
+# Code Review Agent — AI Internship Submission
 
 **Assignment 2: Agent, Adversarial Eval**
 
